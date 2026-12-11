@@ -23,4 +23,7 @@ public abstract class Personaggio {
     public String toString(){
         return ("Nome: " + nome + "\nVita: " + vita + "\nAttacco: " + attacco + "\nDifesa: " + difesa + "\nLivello: " + livello);
     }
+
+    public abstract void setVita(int vita);
+    public abstract void setAttacco(int attacco);
 }
