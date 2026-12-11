@@ -1,7 +1,10 @@
 public class Mago extends Personaggio{
 
-    public Mago(String nome,int vita,int attacco,int difesa,int livello){
+    public int mana;
+
+    public Mago(String nome,int vita,int attacco,int difesa,int livello,int mana){
         super(nome,vita,attacco,difesa,livello);
+        this.mana=mana;
     }
 
     @Override
@@ -22,5 +25,9 @@ public class Mago extends Personaggio{
     @Override
     public void setLivello(int livello){
         super.livello=livello;
+    }
+
+    public void setMana(int mana) {
+        this.mana = mana;
     }
 }
