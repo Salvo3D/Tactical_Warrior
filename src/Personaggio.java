@@ -8,6 +8,11 @@ public abstract class Personaggio {
 
     public Personaggio(){}
 
-    
+    public void attacca(){}
 
+    public void difesa(){}
+
+    public void SetLivello(){}
+
+    
 }
