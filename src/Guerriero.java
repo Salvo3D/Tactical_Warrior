@@ -11,23 +11,27 @@ public class Guerriero extends Personaggio{
     public void setVita(int vita){
         super.vita=vita;
     }
-
     @Override
     public void setAttacco(int attacco){
         super.attacco=attacco;
     }
-
     @Override
     public void setDifesa(int difesa){
         super.difesa=difesa;
     }
-
     @Override
     public void setLivello(int livello){
         super.livello=livello;
     }
-
     public void setStamina(int stamina){
         this.stamina=stamina;
+    }
+    @Override
+    public int attacca(){
+        return super.attacco;
+    }
+    @Override
+    public int difesa(){
+        return super.difesa;
     }
 }

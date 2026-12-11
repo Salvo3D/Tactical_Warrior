@@ -14,14 +14,6 @@ public abstract class Personaggio {
         this.livello=livello;
     }
 
-    public int attacca(){
-        return attacco;
-    }
-
-    public int difesa(){
-        return difesa;
-    }
-
     public String toString(){
         return ("Nome: " + nome + "\nVita: " + vita + "\nAttacco: " + attacco + "\nDifesa: " + difesa + "\nLivello: " + livello);
     }
@@ -30,4 +22,7 @@ public abstract class Personaggio {
     public abstract void setAttacco(int attacco);
     public abstract void setDifesa(int difesa);
     public abstract void setLivello(int livello);
+
+    public abstract int attacca();
+    public abstract int difesa();
 }
