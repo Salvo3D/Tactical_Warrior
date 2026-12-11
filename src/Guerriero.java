@@ -1,7 +1,10 @@
 public class Guerriero extends Personaggio{
 
-    public Guerriero(String nome, int vita, int attacco, int difesa, int livello){
+    public int stamina;
+
+    public Guerriero(String nome, int vita, int attacco, int difesa, int livello, int stamina){
         super(nome, vita, attacco, difesa, livello);
+        this.stamina=stamina;
     }
 
     @Override
@@ -22,5 +25,9 @@ public class Guerriero extends Personaggio{
     @Override
     public void setLivello(int livello){
         super.livello=livello;
+    }
+
+    public void setStamina(int stamina){
+        this.stamina=stamina;
     }
 }
