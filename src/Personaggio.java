@@ -6,7 +6,13 @@ public abstract class Personaggio {
     public int difesa;
     public int livello;
 
-    public Personaggio(){}
+    public Personaggio(String nome, int vita, int attacco, int difesa, int livello){
+        this.nome=nome;
+        this.vita=vita;
+        this.attacco=attacco;
+        this.difesa=difesa;
+        this.livello=livello;
+    }
 
     public void attacca(){}
 
