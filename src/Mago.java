@@ -1,4 +1,4 @@
 public class Mago extends Personaggio{
-    public Mago(){
+    public Mago(String nome,int vita,int attacco,int difesa,int livello){
     }
 }

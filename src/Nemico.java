@@ -1,3 +1,3 @@
 public abstract class Nemico extends Personaggio {
-    public Nemico(){}
+    public Nemico(String nome,int vita,int attacco,int difesa,int livello){}
 }
