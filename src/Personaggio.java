@@ -14,12 +14,14 @@ public abstract class Personaggio {
         this.livello=livello;
     }
 
-    public void attacca(){}
+    public int attacca(){
+        return attacco;
+    }
 
-    public void difesa(){}
-
-    public void SetLivello(){}
-
+    public int difesa(){
+        return difesa;
+    }
+    
     public String toString(){
         return ("Nome: " + nome + "\nVita: " + vita + "\nAttacco: " + attacco + "\nDifesa: " + difesa + "\nLivello: " + livello);
     }
