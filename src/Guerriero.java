@@ -13,4 +13,14 @@ public class Guerriero extends Personaggio{
     public void setAttacco(int attacco){
         super.attacco=attacco;
     }
+
+    @Override
+    public void setDifesa(int difesa){
+        super.difesa=difesa;
+    }
+
+    @Override
+    public void setLivello(int livello){
+        super.livello=livello;
+    }
 }

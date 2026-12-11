@@ -26,4 +26,6 @@ public abstract class Personaggio {
 
     public abstract void setVita(int vita);
     public abstract void setAttacco(int attacco);
+    public abstract void setDifesa(int difesa);
+    public abstract void setLivello(int livello);
 }
