@@ -27,6 +27,15 @@ public class Mago extends Personaggio{
         super.livello=livello;
     }
 
+    @Override
+    public int attacca(){
+        return super.attacco;
+    }
+    @Override
+    public int difesa(){
+        return super.difesa;
+    }
+
     public void setMana(int mana) {
         this.mana = mana;
     }
