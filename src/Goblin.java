@@ -5,18 +5,22 @@ public class Goblin extends Nemico{
 
     @Override
     public void setVita(int vita) {
+        super.vita=vita;
     }
 
     @Override
     public void setAttacco(int attacco) {
+        super.attacco=attacco;
     }
 
     @Override
     public void setDifesa(int difesa) {
+        super.difesa=difesa;
     }
 
     @Override
     public void setLivello(int livello) {
+        super.livello=livello;
     }
 
     @Override

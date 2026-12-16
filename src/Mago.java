@@ -31,6 +31,7 @@ public class Mago extends Personaggio{
     public int attacca(){
         return super.attacco;
     }
+
     @Override
     public int difesa(){
         return super.difesa;
