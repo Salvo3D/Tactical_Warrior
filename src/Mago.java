@@ -1,5 +1,8 @@
+import java.util.Random;
+
 public class Mago extends Personaggio{
 
+    Random random = new Random();
     public int mana;
 
     public Mago(String nome,int vita,int attacco,int difesa,int livello,int mana){
@@ -29,14 +32,23 @@ public class Mago extends Personaggio{
 
     @Override
     public int attacca(){
+        mana--;
         return super.attacco;
     }
+
     @Override
     public int difesa(){
-        return super.difesa;
+        int difesaRandom=random.nextInt(10)+1;
+        if(mana>0 && difesaRandom>8){
+            mana++;
+            return super.difesa;
+        }else{
+            System.out.println("Mana insufficiente");
+            return 0;
+        }
     }
 
-    public void setMana(int mana) {
+    public void ricaricaMana(int mana) {
         this.mana = mana;
     }
 }
