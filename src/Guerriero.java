@@ -1,4 +1,7 @@
+import java.util.Random;
 public class Guerriero extends Personaggio{
+
+    Random random = new Random();
 
     public int stamina;
 
@@ -26,17 +29,29 @@ public class Guerriero extends Personaggio{
     public void setLivello(int livello){
         super.livello=livello;
     }
-    public void setStamina(int stamina){
+    public void ricaricaStamina(int stamina){
         this.stamina=stamina;
     }
 
     @Override
     public int attacca(){
+        stamina--;
         return super.attacco;
     }
 
     @Override
     public int difesa(){
-        return super.difesa;
+        int difesaRandom=random.nextInt(10)+1;
+        if(stamina>0 && difesaRandom>5){
+            stamina++;
+            return super.difesa;
+        }else{
+            if(difesaRandom<=5){
+                System.out.println("Difesa fallita");
+            }else if(stamina==0){
+                System.out.println("Stamina esaurita");
+            }
+            return 0;
+        }
     }
 }

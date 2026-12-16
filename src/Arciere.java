@@ -28,14 +28,19 @@ public class Arciere extends Personaggio{
 
     @Override
     public int attacca(){
-        return super.attacco;
+        if(frecce>0) {
+            return super.attacco;
+        }else{
+            System.out.println("Frecce esaurite");
+            return 0;
+        }
     }
     @Override
     public int difesa(){
         return super.difesa;
     }
 
-    public void setFrecce(int frecce) {
+    public void ricaricaFrecce(int frecce) {
         this.frecce = frecce;
     }
 }
