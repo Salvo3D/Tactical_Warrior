@@ -13,14 +13,17 @@ public class Guerriero extends Personaggio{
     public void setVita(int vita){
         super.vita=vita;
     }
+
     @Override
     public void setAttacco(int attacco){
         super.attacco=attacco;
     }
+
     @Override
     public void setDifesa(int difesa){
         super.difesa=difesa;
     }
+
     @Override
     public void setLivello(int livello){
         super.livello=livello;
@@ -29,11 +32,13 @@ public class Guerriero extends Personaggio{
     public void ricaricaStamina(int stamina){
         this.stamina=stamina;
     }
+
     @Override
     public int attacca(){
         stamina--;
         return super.attacco;
     }
+
     @Override
     public int difesa(){
         int difesaRandom=random.nextInt(10)+1;
