@@ -15,7 +15,7 @@ public abstract class Personaggio implements Azioni{
     }
 
     public String toString(){
-        return ("Nome: " + nome + "\nVita: " + vita + "\nAttacco: " + attacco + "\nDifesa: " + difesa + "\nLivello: " + livello);
+        return ("Nome: " + nome + " | Vita: " + vita + " | Attacco: " + attacco + " | Difesa: " + difesa + " | Livello: " + livello);
     }
 
     public abstract void setVita(int vita);
