@@ -11,7 +11,7 @@ public class Guerriero extends Personaggio{
 
     @Override
     public void setVita(int vita){
-        super.vita=vita;
+        super.vita+=vita;
     }
 
     @Override
@@ -47,18 +47,18 @@ public class Guerriero extends Personaggio{
     }
 
     @Override
-    public int difesa(){
+    public int difendi(int danno){
         int difesaRandom=random.nextInt(10)+1;
         if(stamina>0 && difesaRandom>5){
             stamina--;
-            return super.difesa;
+            return (danno-=difesa);
         }else{
             if(difesaRandom<=5){
                 System.out.println("Difesa fallita");
             }else if(stamina==0){
                 System.out.println("Stamina esaurita");
             }
-            return 0;
+            return danno;
         }
     }
 

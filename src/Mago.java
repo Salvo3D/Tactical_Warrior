@@ -12,7 +12,7 @@ public class Mago extends Personaggio{
 
     @Override
     public void setVita(int vita){
-        super.vita=vita;
+        super.vita+=vita;
     }
 
     @Override
@@ -44,14 +44,14 @@ public class Mago extends Personaggio{
     }
 
     @Override
-    public int difesa(){
+    public int difendi(int danno){
         int difesaRandom=random.nextInt(10)+1;
         if(mana>0 && difesaRandom>8){
             mana++;
-            return super.difesa;
+            return (danno-=difesa);
         }else{
             System.out.println("Mana insufficiente");
-            return 0;
+            return danno;
         }
     }
 

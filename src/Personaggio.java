@@ -1,4 +1,4 @@
-public abstract class Personaggio {
+public abstract class Personaggio implements Azioni{
 
     public String nome;
     public int vita;
@@ -21,12 +21,10 @@ public abstract class Personaggio {
     public abstract void setVita(int vita);
     public abstract int getVita();
 
-    //public abstract void setAttacco(int attacco);
-    //public abstract void setDifesa(int difesa);
-    //public abstract void setLivello(int livello);
-
+    @Override
     public abstract int attacca();
-    public abstract int difesa();
+    @Override
+    public abstract int difendi(int danno);
 
     public abstract void isAttaccato(int danno);
 }

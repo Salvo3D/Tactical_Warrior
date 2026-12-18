@@ -9,7 +9,7 @@ public class Arciere extends Personaggio{
 
     @Override
     public void setVita(int vita){
-        super.vita=vita;
+        super.vita+=vita;
     }
 
     @Override
@@ -44,8 +44,8 @@ public class Arciere extends Personaggio{
     }
 
     @Override
-    public int difesa(){
-        return super.difesa;
+    public int difendi(int danno){
+        return (danno-=difesa);
     }
 
     @Override

@@ -5,7 +5,7 @@ public class Goblin extends Nemico{
 
     @Override
     public void setVita(int vita) {
-        super.vita=vita;
+        super.vita+=vita;
     }
 
     @Override
@@ -36,8 +36,8 @@ public class Goblin extends Nemico{
     }
 
     @Override
-    public int difesa() {
-        return super.difesa;
+    public int difendi(int danno) {
+        return (danno-=difesa);
     }
 
     @Override

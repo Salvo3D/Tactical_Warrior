@@ -30,5 +30,6 @@ public class Main{
 
     }
 }
-//orco attacca mago --> mago.isAttaccato(orco.attacca());
-//mago difende --> mago.setVita(mago.difesa());
+//orco attacca mago --> int danno = orco.attacca();
+//mago difende --> mago.isAttaccato(mago.difesa(danno));
+//mago NO dif --> mago.isAttaccato(danno);
