@@ -14,6 +14,7 @@ public class Guerriero extends Personaggio{
         super.vita=vita;
     }
 
+/*
     @Override
     public void setAttacco(int attacco){
         super.attacco=attacco;
@@ -28,6 +29,7 @@ public class Guerriero extends Personaggio{
     public void setLivello(int livello){
         super.livello=livello;
     }
+ */
 
     public void ricaricaStamina(int stamina){
         this.stamina=stamina;
