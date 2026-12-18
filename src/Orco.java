@@ -25,7 +25,7 @@ public class Orco extends Nemico{
 
     @Override
     public int attacca() {
-        return 0;
+        return attacco;
     }
 
     @Override
@@ -34,6 +34,12 @@ public class Orco extends Nemico{
     }
 
     @Override
+    public void isAttaccato(int danno){
+        super.vita-=danno;
+    }
+
+    @Override
     public void statistiche() {
+            System.out.println("ORCO\nVita: " + vita + "\nLivello: " + livello);
     }
 }

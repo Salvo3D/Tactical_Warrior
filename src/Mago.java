@@ -48,7 +48,15 @@ public class Mago extends Personaggio{
         }
     }
 
-    public void ricaricaMana(int mana) {
-        this.mana = mana;
+    @Override
+    public void isAttaccato(int danno){
+        super.vita-=danno;
+    }
+
+    public void ricaricaMana() {
+        this.mana+=5;
+        if(mana>10){
+            mana=10;
+        }
     }
 }

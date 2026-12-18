@@ -25,12 +25,17 @@ public class Goblin extends Nemico{
 
     @Override
     public int attacca() {
-        return 0;
+        return attacco;
     }
 
     @Override
     public int difesa() {
         return 0;
+    }
+
+    @Override
+    public void isAttaccato(int danno){
+        super.vita-=danno;
     }
 
     @Override
