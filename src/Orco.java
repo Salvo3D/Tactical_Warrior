@@ -23,7 +23,7 @@ public class Orco extends Nemico{
         super.livello=livello;
     }
  */
-    
+
     @Override
     public int attacca() {
         return attacco;
@@ -31,7 +31,7 @@ public class Orco extends Nemico{
 
     @Override
     public int difesa() {
-        return 0;
+        return super.difesa;
     }
 
     @Override

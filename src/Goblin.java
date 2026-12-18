@@ -32,7 +32,7 @@ public class Goblin extends Nemico{
 
     @Override
     public int difesa() {
-        return 0;
+        return super.difesa;
     }
 
     @Override
