@@ -35,7 +35,7 @@ public class Arciere extends Personaggio{
             return 0;
         }
     }
-    
+
     @Override
     public int difesa(){
         return super.difesa;
