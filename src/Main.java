@@ -1,4 +1,11 @@
 public class Main{
-    public static void main() {
+    public static void main(String[] args) {
+        Guerriero guerriero = new Guerriero("guerriero",100,15,20,1,5);
+        Mago mago = new Mago("mago",100,25,10,1,5);
+        Arciere arciere = new Arciere("arciere",100,30,5,1,10);
+        Goblin goblin1 = new Goblin("goblin delle ande",80,10,5,1);
+        Goblin goblin2 = new Goblin("goblin delle caverne",60,30,20,3);
+        Orco orco = new Orco("orco",150,25,25,1);
+
     }
 }
