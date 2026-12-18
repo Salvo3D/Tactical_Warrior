@@ -15,7 +15,17 @@ public class Main{
 
         //ciclo che fa funzionare il gioco (tutti morti)
         while(((guerriero.getVita()>0) && (mago.getVita()>0) && (arciere.getVita()>0)) || ((goblin1.getVita()>0) && (goblin2.getVita()>0) && (orco.getVita()>0))){
-            
+
+
+
+            if((guerriero.getVita()==0) && (mago.getVita()==0) && (arciere.getVita()==0)){
+                System.out.println("Hai perso");
+                break;
+            }
+            if((goblin1.getVita()==0) && (goblin2.getVita()==0) && (orco.getVita()==0)){
+                System.out.println("Hai vinto");
+                break;
+            }
         }
 
     }
