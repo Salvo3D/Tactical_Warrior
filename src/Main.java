@@ -5,15 +5,11 @@ public class Main{
         Scanner sc = new Scanner(System.in);
 
         Guerriero guerriero = new Guerriero("Alfonso",100,25,20,1,5);
-
         Mago mago = new Mago("Mulino",100,35,10,1,5);
-
         Arciere arciere = new Arciere("Sniper",100,40,5,1,10);
 
         Goblin goblin1 = new Goblin("Goblin delle Ande",80,20,5,1);
-
         Goblin goblin2 = new Goblin("Goblin delle Caverne",60,30,20,3);
-
         Orco orco = new Orco("Orcu",150,35,25,1);
 
         System.out.println("TACTICAL WARRIOR");
