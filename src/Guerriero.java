@@ -54,4 +54,16 @@ public class Guerriero extends Personaggio{
             return 0;
         }
     }
+
+    @Override
+    public void isAttaccato(int danno){
+        super.vita-=danno;
+    }
+
+    public void riposa(){
+        stamina+=5;
+        if(stamina>10){
+            stamina=10;
+        }
+    }
 }

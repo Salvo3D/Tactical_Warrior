@@ -25,4 +25,6 @@ public abstract class Personaggio {
 
     public abstract int attacca();
     public abstract int difesa();
+
+    public abstract void isAttaccato(int danno);
 }
