@@ -1,5 +1,8 @@
+import java.util.Scanner;
 public class Main{
-    public static void main(String[] args) {
+    public static void main (String[] args) {
+
+        Scanner sc = new Scanner(System.in);
 
         Guerriero guerriero = new Guerriero("Alfonso",100,25,20,1,5);
 
@@ -13,31 +16,94 @@ public class Main{
 
         Orco orco = new Orco("Orcu",150,35,25,1);
 
+        System.out.println("TACTICAL WARRIOR");
+        System.out.println();
+        System.out.println("I tuoi eroi:");
+        System.out.println("Guerriero: \n" + guerriero);
+        System.out.println("\nArciere: \n" + arciere);
+        System.out.println("\nMago: \n" + mago);
+        System.out.println();
+        System.out.println("I nemici:");
+        System.out.println("Goblin: \n" + goblin1);
+        System.out.println("\nGoblin: \n" + goblin2);
+        System.out.println("\nOrco: \n" + orco);
+        System.out.println();
+
+        int personaggio;
+        int mossa;
+        int nemico;
+        int danno;
+
+        boolean run = true;
         //ciclo che fa funzionare il gioco (tutti morti)
-       // while(((guerriero.getVita()>0) && (mago.getVita()>0) && (arciere.getVita()>0)) || ((goblin1.getVita()>0) && (goblin2.getVita()>0) && (orco.getVita()>0))){
+        while(run){
 
-            System.out.println("TACTICAL WARRIOR");
-            System.out.println();
-            System.out.println("I tuoi eroi:");
-            System.out.println("Guerriero: \n" + guerriero);
-            System.out.println("\nArciere: \n" + arciere);
-            System.out.println("\nMago: \n" + mago);
-            System.out.println();
-            System.out.println("I nemici:");
-            System.out.println("Goblin: \n" + goblin1);
-            System.out.println("\nGoblin: \n" + goblin2);
-            System.out.println("\nOrco: \n" + orco);
-
+            boolean turno = true;
+            if(turno){
+                System.out.print("Scegli il personaggio: ");
+                personaggio = sc.nextInt();
+                switch(personaggio){
+                    case 1://guerriero
+                        System.out.print("scegli la mossa: 1=Attacca 2=Riposa --> ");
+                        mossa = sc.nextInt();
+                        switch(mossa){
+                            case 1:
+                                System.out.print("Scegli chi attaccare: 1=goblin1 2=goblin2 3=orco -->");
+                                nemico = sc.nextInt();
+                                switch(nemico){
+                                    case 1: goblin1.isAttaccato(guerriero.attacca());break;
+                                    case 2: goblin2.isAttaccato(guerriero.attacca());break;
+                                    case 3: orco.isAttaccato(guerriero.attacca());break;
+                                    default: System.out.println("Nemico non trovato, attacco vuoto");
+                                }
+                            case 2: guerriero.riposa();break;
+                            default: System.out.println("Mossa non valida");
+                        }
+                    case 2://mago
+                        System.out.print("scegli la mossa: 1=Attacca 2=Ricarica la Mana --> ");
+                        mossa = sc.nextInt();
+                        switch(mossa){
+                            case 1:
+                                System.out.print("Scegli chi attaccare: 1=goblin1 2=goblin2 3=orco -->");
+                                nemico = sc.nextInt();
+                                switch(nemico){
+                                    case 1: goblin1.isAttaccato(mago.attacca());break;
+                                    case 2: goblin2.isAttaccato(mago.attacca());break;
+                                    case 3: orco.isAttaccato(mago.attacca());break;
+                                }
+                            case 2: mago.ricaricaMana();break;
+                        }
+                    case 3://arciere
+                        System.out.print("scegli la mossa: 1=Attacca 2=Ricarica le Frecce --> ");
+                        mossa = sc.nextInt();
+                        switch(mossa){
+                            case 1:
+                                System.out.print("Scegli chi attaccare: 1=goblin1 2=goblin2 3=orco --> ");
+                                nemico = sc.nextInt();
+                                switch(nemico){
+                                    case 1: goblin1.isAttaccato(arciere.attacca());break;
+                                    case 2: goblin2.isAttaccato(arciere.attacca());break;
+                                    case 3: orco.isAttaccato(arciere.attacca());break;
+                                }
+                            case 2: arciere.ricaricaFrecce();break;
+                        }
+                    default: System.out.print("Personaggio non trovato, salti il turno");
+                }
+                turno=false;
+            }else{
+                //logica nemici
+                turno=true;
+            }
 
             if((guerriero.getVita()==0) && (mago.getVita()==0) && (arciere.getVita()==0)){
                 System.out.println("Hai perso");
-                //break;
+                run = false;
             }
             if((goblin1.getVita()==0) && (goblin2.getVita()==0) && (orco.getVita()==0)){
                 System.out.println("Hai vinto");
-                //break;
+                run = false;
             }
-        //}
+        }
 
     }
 }

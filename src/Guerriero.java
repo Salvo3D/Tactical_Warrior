@@ -19,10 +19,6 @@ public class Guerriero extends Personaggio{
         return super.vita;
     }
 
-    public void ricaricaStamina(int stamina){
-        this.stamina=stamina;
-    }
-
     @Override
     public int attacca(){
         stamina--;
