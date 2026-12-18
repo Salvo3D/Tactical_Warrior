@@ -1,11 +1,12 @@
 public class Arciere extends Personaggio{
+
     public int frecce;
+
     public Arciere(String nome,int vita,int attacco,int difesa,int livello,int frecce){
         super(nome,vita,attacco,difesa,livello);
         this.frecce=frecce;
     }
-
-
+    
     @Override
     public void setVita(int vita){
         super.vita=vita;
