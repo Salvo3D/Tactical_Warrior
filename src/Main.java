@@ -1,8 +1,10 @@
 import java.util.Scanner;
+import java.util.Random;
 public class Main{
     public static void main (String[] args) {
 
         Scanner sc = new Scanner(System.in);
+        Random rand = new Random();
 
         Guerriero guerriero = new Guerriero("Alfonso",100,25,20,1,5);
         Mago mago = new Mago("Mulino",100,35,10,1,5);
@@ -29,6 +31,7 @@ public class Main{
         int mossa;
         int nemico;
         int danno;
+        int difesa;
 
         boolean run = true;
         //ciclo che fa funzionare il gioco (tutti morti)
@@ -93,7 +96,49 @@ public class Main{
                 }
                 turno=false;
             }else{
-                //logica nemici
+                personaggio=rand.nextInt(3)+1;
+                switch(personaggio){
+                    case 1://goblin1
+                        mossa=rand.nextInt(2)+1;
+                        switch(mossa){
+                            case 1:
+                                danno=goblin1.attacca();
+                                nemico=rand.nextInt(3)+1;
+                                switch(nemico){
+                                    case 1:
+                                        System.out.println("vuoi difendere il guerriero?: 0=no 1=si");
+                                        difesa=sc.nextInt();
+                                        switch(difesa){
+                                            case 0:guerriero.isAttaccato(danno);break;
+                                            case 1:guerriero.isAttaccato(guerriero.difendi(danno));break;
+                                            default:System.out.println("Difesa non valida");guerriero.isAttaccato(difesa);break;
+                                        }
+                                        break;
+                                    case 2:
+                                        System.out.println("vuoi difendere il mago?: 0=no 1=si");
+                                        difesa=sc.nextInt();
+                                        switch(difesa){
+                                            case 0:mago.isAttaccato(danno);break;
+                                            case 1:mago.isAttaccato(mago.difendi(danno));break;
+                                            default:System.out.println("Difesa non valida");mago.isAttaccato(difesa);break;
+                                        }
+                                        break;
+                                    case 3:
+                                        System.out.println("vuoi difendere l'arciere?: 0=no 1=si");
+                                        difesa=sc.nextInt();
+                                        switch(difesa){
+                                            case 0:arciere.isAttaccato(danno);break;
+                                            case 1:arciere.isAttaccato(arciere.difendi(danno));break;
+                                            default:System.out.println("Difesa non valida");arciere.isAttaccato(difesa);break;
+                                        }
+                                        break;
+                                }
+                            case 2://difesa nemico
+                        }
+                    case 2://goblin2
+
+                    case 3://orco
+                }
                 turno=true;
             }
 
@@ -109,6 +154,7 @@ public class Main{
 
     }
 }
+
 //orco attacca mago --> int danno = orco.attacca();
-//mago difende --> mago.isAttaccato(mago.difesa(danno));
+//mago difende --> mago.isAttaccato(mago.difendi(danno));
 //mago NO dif --> mago.isAttaccato(danno);
