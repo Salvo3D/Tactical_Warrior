@@ -13,6 +13,11 @@ public class Main{
 
         Orco orco = new Orco("orco",150,25,25,1);
 
+        //ciclo che fa funzionare il gioco (tutti morti)
+        while(((guerriero.getVita()>0) && (mago.getVita()>0) && (arciere.getVita()>0)) || ((goblin1.getVita()>0) && (goblin2.getVita()>0) && (orco.getVita()>0))){
+            
+        }
+
     }
 }
 //orco attacca mago --> mago.isAttaccato(orco.attacca());
