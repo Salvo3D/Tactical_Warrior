@@ -17,21 +17,6 @@ public class Arciere extends Personaggio{
         return super.vita;
     }
 
-/*    @Override
-    public void setAttacco(int attacco){
-        super.attacco=attacco;
-    }
-
-    @Override
-    public void setDifesa(int difesa){
-        super.difesa=difesa;
-    }
-
-    @Override
-    public void setLivello(int livello){
-        super.livello=livello;
-    }
- */
 
     @Override
     public int attacca(){
