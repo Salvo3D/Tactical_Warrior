@@ -36,7 +36,7 @@ public class Main{
 
             boolean turno = true;
             if(turno){
-                System.out.print("Scegli il personaggio: ");
+                System.out.print("Scegli il personaggio: 1=Guerriero 2=Mago 3=Arciere --> ");
                 personaggio = sc.nextInt();
                 switch(personaggio){
                     case 1://guerriero
@@ -47,14 +47,16 @@ public class Main{
                                 System.out.print("Scegli chi attaccare: 1=goblin1 2=goblin2 3=orco -->");
                                 nemico = sc.nextInt();
                                 switch(nemico){
-                                    case 1: goblin1.isAttaccato(guerriero.attacca());break;
-                                    case 2: goblin2.isAttaccato(guerriero.attacca());break;
-                                    case 3: orco.isAttaccato(guerriero.attacca());break;
+                                    case 1: goblin1.isAttaccato(guerriero.attacca());System.out.println("Hai attacato " + goblin1.getNome());break;
+                                    case 2: goblin2.isAttaccato(guerriero.attacca());System.out.println("Hai attacato " + goblin2.getNome());break;
+                                    case 3: orco.isAttaccato(guerriero.attacca());System.out.println("Hai attacato " + orco.getNome());break;
                                     default: System.out.println("Nemico non trovato, attacco vuoto");
                                 }
+                                break;
                             case 2: guerriero.riposa();break;
                             default: System.out.println("Mossa non valida");
                         }
+                        break;
                     case 2://mago
                         System.out.print("scegli la mossa: 1=Attacca 2=Ricarica la Mana --> ");
                         mossa = sc.nextInt();
@@ -63,12 +65,14 @@ public class Main{
                                 System.out.print("Scegli chi attaccare: 1=goblin1 2=goblin2 3=orco -->");
                                 nemico = sc.nextInt();
                                 switch(nemico){
-                                    case 1: goblin1.isAttaccato(mago.attacca());break;
-                                    case 2: goblin2.isAttaccato(mago.attacca());break;
-                                    case 3: orco.isAttaccato(mago.attacca());break;
+                                    case 1: goblin1.isAttaccato(mago.attacca());System.out.println("Hai attacato " + goblin1.getNome());break;
+                                    case 2: goblin2.isAttaccato(mago.attacca());System.out.println("Hai attacato " + goblin2.getNome());break;
+                                    case 3: orco.isAttaccato(mago.attacca());System.out.println("Hai attacato " + orco.getNome());break;
                                 }
+                                break;
                             case 2: mago.ricaricaMana();break;
                         }
+                        break;
                     case 3://arciere
                         System.out.print("scegli la mossa: 1=Attacca 2=Ricarica le Frecce --> ");
                         mossa = sc.nextInt();
@@ -77,12 +81,14 @@ public class Main{
                                 System.out.print("Scegli chi attaccare: 1=goblin1 2=goblin2 3=orco --> ");
                                 nemico = sc.nextInt();
                                 switch(nemico){
-                                    case 1: goblin1.isAttaccato(arciere.attacca());break;
-                                    case 2: goblin2.isAttaccato(arciere.attacca());break;
-                                    case 3: orco.isAttaccato(arciere.attacca());break;
+                                    case 1: goblin1.isAttaccato(arciere.attacca());System.out.println("Hai attacato " + goblin1.getNome());break;
+                                    case 2: goblin2.isAttaccato(arciere.attacca());System.out.println("Hai attacato " + goblin2.getNome());break;
+                                    case 3: orco.isAttaccato(arciere.attacca());System.out.println("Hai attacato " + orco.getNome());break;
                                 }
+                                break;
                             case 2: arciere.ricaricaFrecce();break;
                         }
+                        break;
                     default: System.out.print("Personaggio non trovato, salti il turno");
                 }
                 turno=false;

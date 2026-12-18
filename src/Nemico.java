@@ -3,5 +3,7 @@ public abstract class Nemico extends Personaggio {
         super(nome,vita,attacco,difesa,livello);
     }
 
+    public abstract String getNome();
+
     public abstract void statistiche();
 }

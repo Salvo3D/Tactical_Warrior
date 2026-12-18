@@ -12,6 +12,11 @@ public class Orco extends Nemico{
     }
 
     @Override
+    public String  getNome(){
+        return super.nome;
+    }
+
+    @Override
     public int attacca() {
         return attacco;
     }
