@@ -12,7 +12,7 @@ public class Arciere extends Personaggio{
         super.vita=vita;
     }
 
-    @Override
+/*    @Override
     public void setAttacco(int attacco){
         super.attacco=attacco;
     }
@@ -26,6 +26,7 @@ public class Arciere extends Personaggio{
     public void setLivello(int livello){
         super.livello=livello;
     }
+ */
 
     @Override
     public int attacca(){

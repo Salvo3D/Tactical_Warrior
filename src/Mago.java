@@ -15,6 +15,7 @@ public class Mago extends Personaggio{
         super.vita=vita;
     }
 
+/*
     @Override
     public void setAttacco(int attacco){
         super.attacco=attacco;
@@ -29,6 +30,7 @@ public class Mago extends Personaggio{
     public void setLivello(int livello){
         super.livello=livello;
     }
+*/
 
     @Override
     public int attacca(){

@@ -7,7 +7,7 @@ public class Orco extends Nemico{
         super.vita=vita;
 
     }
-
+/*
     @Override
     public void setAttacco(int attacco) {
         super.attacco=attacco;
@@ -22,7 +22,8 @@ public class Orco extends Nemico{
     public void setLivello(int livello) {
         super.livello=livello;
     }
-
+ */
+    
     @Override
     public int attacca() {
         return attacco;

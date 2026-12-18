@@ -9,3 +9,5 @@ public class Main{
 
     }
 }
+//orco attacca mago --> mago.isAttaccato(orco.attacca());
+//mago difende --> mago.setVita(mago.difesa());

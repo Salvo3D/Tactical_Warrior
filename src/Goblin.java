@@ -8,6 +8,7 @@ public class Goblin extends Nemico{
         super.vita=vita;
     }
 
+/*
     @Override
     public void setAttacco(int attacco) {
         super.attacco=attacco;
@@ -22,6 +23,7 @@ public class Goblin extends Nemico{
     public void setLivello(int livello) {
         super.livello=livello;
     }
+ */
 
     @Override
     public int attacca() {
