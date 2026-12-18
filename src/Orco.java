@@ -5,8 +5,13 @@ public class Orco extends Nemico{
     @Override
     public void setVita(int vita) {
         super.vita=vita;
-
     }
+
+    @Override
+    public int getVita(){
+        return super.vita;
+    }
+
 /*
     @Override
     public void setAttacco(int attacco) {

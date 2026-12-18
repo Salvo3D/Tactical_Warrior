@@ -14,6 +14,11 @@ public class Guerriero extends Personaggio{
         super.vita=vita;
     }
 
+    @Override
+    public int getVita(){
+        return super.vita;
+    }
+
 /*
     @Override
     public void setAttacco(int attacco){
